@@ -1,3 +1,5 @@
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Trendyol/go-mongo-cdc-postgresql/badge)](https://scorecard.dev/viewer/?uri=github.com/Trendyol/go-mongo-cdc-postgresql)
 # Go Mongo CDC PostgreSQL [![Go Reference](https://pkg.go.dev/badge/github.com/Trendyol/go-mongo-cdc-postgresql.svg)](https://pkg.go.dev/github.com/Trendyol/go-mongo-cdc-postgresql) [![Go Report Card](https://goreportcard.com/badge/github.com/Trendyol/go-mongo-cdc-postgresql)](https://goreportcard.com/report/github.com/Trendyol/go-mongo-cdc-postgresql)
 
 MongoDB Change Data Capture (CDC) connector for PostgreSQL. This library provides
